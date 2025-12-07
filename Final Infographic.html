@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social-Emotional Learning: Research & Children's Welfare</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&family=Righteous&family=Roboto:wght@300;400;700;900&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #2C5F5D;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .infographic {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #2C5F5D;
+            overflow: hidden;
+            box-shadow: 0 20px 80px rgba(0,0,0,0.5);
+        }
+        
+        /* Header Section */
+        .header {
+            background: #2C5F5D;
+            padding: 30px 30px 20px;
+            text-align: center;
+            position: relative;
+            border-bottom: 8px solid #FF6B5B;
+        }
+        
+        .ribbon {
+            background: #7DB8B3;
+            color: #2C5F5D;
+            padding: 15px 40px;
+            display: inline-block;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.8em;
+            letter-spacing: 3px;
+            position: relative;
+            margin-bottom: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 0 #5A9A95;
+        }
+        
+        .ribbon::before,
+        .ribbon::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 0;
+            height: 0;
+            border-style: solid;
+        }
+        
+        .ribbon::before {
+            left: -20px;
+            border-width: 25px 20px 25px 0;
+            border-color: transparent #7DB8B3 transparent transparent;
+        }
+        
+        .ribbon::after {
+            right: -20px;
+            border-width: 25px 0 25px 20px;
+            border-color: transparent transparent transparent #7DB8B3;
+        }
+        
+        .main-title {
+            font-family: 'Alfa Slab One', cursive;
+            font-size: 4em;
+            color: #FF6B5B;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1;
+            margin: 20px 0;
+            text-shadow: 
+                4px 4px 0 #F4A261,
+                8px 8px 0 rgba(0,0,0,0.2);
+            position: relative;
+        }
+        
+        .subtitle {
+            font-family: 'Righteous', cursive;
+            font-size: 1.2em;
+            color: #B8E5E1;
+            margin-bottom: 10px;
+        }
+        
+        .badge {
+            background: #FF6B5B;
+            color: white;
+            padding: 8px 20px;
+            display: inline-block;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1em;
+            letter-spacing: 2px;
+            margin-top: 15px;
+            transform: rotate(-2deg);
+            box-shadow: 3px 3px 0 rgba(0,0,0,0.3);
+        }
+        
+        /* Issue Section */
+        .issue-section {
+            background: #2C5F5D;
+            padding: 40px 30px;
+            position: relative;
+            border-bottom: 8px solid #FF6B5B;
+        }
+        
+        .warning-container {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .warning-triangle {
+            width: 0;
+            height: 0;
+            border-left: 150px solid transparent;
+            border-right: 150px solid transparent;
+            border-bottom: 260px solid #FF6B5B;
+            margin: 0 auto 30px;
+            position: relative;
+            filter: drop-shadow(0 8px 0 #D94A3D);
+        }
+        
+        .warning-content {
+            position: absolute;
+            top: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 250px;
+            text-align: center;
+        }
+        
+        .warning-icon {
+            font-size: 3em;
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        .warning-stat {
+            font-family: 'Alfa Slab One', cursive;
+            font-size: 3.5em;
+            color: white;
+            line-height: 1;
+        }
+        
+        .warning-text {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1em;
+            color: white;
+            letter-spacing: 1px;
+            margin-top: 5px;
+            line-height: 1.2;
+        }
+        
+        .issue-title {
+            font-family: 'Alfa Slab One', cursive;
+            font-size: 2.5em;
+            color: #FF6B5B;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+        }
+        
+        .issue-list {
+            list-style: none;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .issue-list li {
+            background: #B8E5E1;
+            color: #2C5F5D;
+            padding: 15px 20px;
+            margin: 10px 0;
+            font-weight: 700;
+            font-size: 0.95em;
+            position: relative;
+            padding-left: 50px;
+            box-shadow: 0 4px 0 #7DB8B3;
+        }
+        
+        .issue-list li::before {
+            content: "●";
+            position: absolute;
+            left: 20px;
+            font-size: 1.5em;
+            color: #FF6B5B;
+        }
+        
+        /* Research Section */
+        .research-section {
+            background: #B8E5E1;
+            padding: 50px 30px;
+            border-bottom: 8px solid #FF6B5B;
+        }
+        
+        .section-header {
+            font-family: 'Righteous', cursive;
+            font-size: 2.2em;
+            color: #2C5F5D;
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .stat-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 6px 0 #7DB8B3;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .stat-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.4em;
+            color: #2C5F5D;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .stat-desc {
+            color: #2C5F5D;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+
+        /* New Context Box */
+        .context-box {
+            background: #2C5F5D;
+            color: #B8E5E1;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 700px;
+            margin: 30px auto 0;
+            box-shadow: 0 6px 0 #1a3837;
+            border-left: 6px solid #FF6B5B;
+        }
+
+        .context-box h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            color: #FF6B5B;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .context-box p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        
+        /* Intervention Section */
+        .intervention-section {
+            background: linear-gradient(135deg, #2C5F5D 0%, #1a3837 100%);
+            padding: 50px 30px;
+            border-bottom: 8px solid #FF6B5B;
+        }
+        
+        .intervention-section .section-header {
+            color: #FF6B5B;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+        }
+        
+        .expert-box {
+            background: #FF6B5B;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            box-shadow: 0 8px 0 #D94A3D;
+        }
+        
+        .expert-name {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.8em;
+            color: white;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+        
+        .expert-title {
+            color: #FFE5E0;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+        
+        .expert-quote {
+            color: white;
+            font-size: 1.05em;
+            line-height: 1.6;
+            font-style: italic;
+            position: relative;
+            padding: 20px 0;
+            border-top: 2px solid rgba(255,255,255,0.3);
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+        }
+        
+        .practices-title {
+            font-family: 'Righteous', cursive;
+            font-size: 1.8em;
+            color: #B8E5E1;
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .practice-card {
+            background: #B8E5E1;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 20px auto;
+            max-width: 700px;
+            box-shadow: 0 6px 0 #7DB8B3;
+        }
+        
+        .practice-card h4 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.6em;
+            color: #2C5F5D;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .practice-card > p {
+            color: #2C5F5D;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 1.05em;
+            line-height: 1.5;
+        }
+        
+        .practice-bullets {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .practice-bullets li {
+            color: #2C5F5D;
+            padding: 10px 0 10px 35px;
+            position: relative;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+        
+        .practice-bullets li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #FF6B5B;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        /* New Evidence Section */
+        .evidence-section {
+            background: #F4A261;
+            padding: 50px 30px;
+            border-bottom: 8px solid #FF6B5B;
+        }
+
+        .evidence-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .evidence-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 6px 0 #D94A3D;
+            border-left: 6px solid #2C5F5D;
+        }
+
+        .evidence-card h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            color: #2C5F5D;
+            font-size: 1.5em;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        .evidence-card p {
+            color: #2C5F5D;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        .evidence-card strong {
+            color: #FF6B5B;
+        }
+        
+        /* Priorities Section */
+        .priorities-section {
+            background: #7DB8B3;
+            padding: 50px 30px;
+            border-bottom: 8px solid #FF6B5B;
+        }
+        
+        .priority-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .priority-box {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 6px 0 #5A9A95;
+            transition: transform 0.3s;
+        }
+        
+        .priority-box:hover {
+            transform: translateY(-5px);
+        }
+        
+        .priority-number {
+            font-family: 'Alfa Slab One', cursive;
+            font-size: 3.5em;
+            color: #FF6B5B;
+            line-height: 1;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.1);
+        }
+        
+        .priority-box h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.4em;
+            color: #2C5F5D;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        
+        .priority-box p {
+            color: #2C5F5D;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+        
+        /* Call to Action */
+        .call-to-action {
+            background: #FF6B5B;
+            padding: 50px 30px;
+            text-align: center;
+            border-bottom: 8px solid #D94A3D;
+        }
+        
+        .cta-title {
+            font-family: 'Alfa Slab One', cursive;
+            font-size: 3em;
+            color: white;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+        }
+        
+        .cta-text {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: white;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        .highlight-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 30px auto;
+            box-shadow: 0 8px 0 #D94A3D;
+        }
+        
+        .highlight-quote {
+            font-family: 'Righteous', cursive;
+            font-size: 1.4em;
+            color: #2C5F5D;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        .highlight-author {
+            font-family: 'Bebas Neue', sans-serif;
+            color: #FF6B5B;
+            font-size: 1.1em;
+            letter-spacing: 2px;
+        }
+        
+        .key-takeaway {
+            background: #2C5F5D;
+            color: #B8E5E1;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 700px;
+            margin: 30px auto 0;
+            font-size: 1.05em;
+            line-height: 1.7;
+            box-shadow: 0 6px 0 #1a3837;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #2C5F5D;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .footer-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.4em;
+            color: #FF6B5B;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        
+        .footer-info {
+            color: #7DB8B3;
+            font-size: 0.9em;
+            margin: 5px 0;
+        }
+        
+        .footer-credit {
+            color: #B8E5E1;
+            font-size: 0.85em;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid #7DB8B3;
+        }
+
+        .footer-citation {
+            color: #B8E5E1;
+            font-size: 0.85em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.5em;
+            }
+            
+            .stats-grid,
+            .priority-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .warning-triangle {
+                border-left: 100px solid transparent;
+                border-right: 100px solid transparent;
+                border-bottom: 180px solid #FF6B5B;
+            }
+            
+            .warning-content {
+                top: 50px;
+                width: 150px;
+            }
+            
+            .warning-stat {
+                font-size: 2.5em;
+            }
+
+            .priority-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="infographic">
+        <!-- Header -->
+        <div class="header">
+            <div class="ribbon">The Critical Issue</div>
+            <h1 class="main-title">SEL Crisis!</h1>
+            <p class="subtitle">How Research Is Transforming Education and Supporting Children</p>
+            <div class="badge">Theme 7: Research & Children's Welfare</div>
+        </div>
+        
+        <!-- Issue Section -->
+        <div class="issue-section">
+            <div class="warning-container">
+                <div class="warning-triangle">
+                    <div class="warning-content">
+                        <div class="warning-icon">⚠</div>
+                        <div class="warning-stat" style="font-size: 2.2em; line-height: 1.2;">CRISIS</div>
+                        <div class="warning-text">STUDENTS LACKING INTERPERSONAL SKILLS</div>
+                    </div>
+                </div>
+                
+                <h2 class="issue-title">The Growing Crisis</h2>
+                
+                <ul class="issue-list">
+                    <li>Increased heavy reliance on technology has reduced face-to-face interactions</li>
+                    <li>The COVID-19 pandemic has disrupted normal social development patterns</li>
+                    <li>Children lack practice in core interpersonal skills needed for lifelong success</li>
+                    <li>Learning loss is greatest for students whose achievement was already weak</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Research Section -->
+        <div class="research-section">
+            <h2 class="section-header">What Research Shows</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">⏰</div>
+                    <div class="stat-title">Timing Matters</div>
+                    <div class="stat-desc">Early interventions are crucial. Addressing difficulties before children lose confidence prevents resentment toward learning.</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">🧬</div>
+                    <div class="stat-title">Biology and Environment</div>
+                    <div class="stat-desc">Behavioral therapy combined with supportive environments produces lasting benefits for child development.</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">🏠</div>
+                    <div class="stat-title">Acknowledging Out-of-Classroom Causes</div>
+                    <div class="stat-desc">It is important to acknowledge that a child may be attending school from an unsupportive household. Schools should continue to be a space where teachers can recognize these behaviors and provide both academic and emotional support.</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-title">Community Learning</div>
+                    <div class="stat-desc">Classrooms as communities allow children to develop skills related to cooperation, responsibility, and mutual respect with others.</div>
+                </div>
+            </div>
+
+            <div class="context-box">
+                <h3>🔄 Every Problem Has Many Causes</h3>
+                <p>The greater the number of risk factors, the more likely a child is to have low IQ, poor socioemotional skills, and psychiatric disorders. Therefore, providing effective treatment may require addressing many particular difficulties simultaneously (Siegler et al., 2024).</p>
+            </div>
+        </div>
+        
+        <!-- Evidence Section -->
+        <div class="evidence-section">
+            <h2 class="section-header">Research-Backed Evidence</h2>
+            
+            <div class="evidence-grid">
+                <div class="evidence-card">
+                    <h3>📚 The Abecedarian Project</h3>
+                    <p>This optimally staffed, carefully designed program started during infancy and lasted through age 5. Results demonstrate that <strong>intensive programs that start early can have substantial and lasting benefits</strong> on academic achievement and social skills that continued throughout childhood and adolescence (Siegler et al., 2024).</p>
+                </div>
+
+                <div class="evidence-card">
+                    <h3>🎯 Project Head Start</h3>
+                    <p>Evaluations show that early educational programs increase children's IQs and achievement test scores. At-risk children who participate are <strong>less likely to be held back in school or assigned to special education</strong>, and are <strong>more likely to graduate from high school and attend college</strong> (Siegler et al., 2024).</p>
+                </div>
+
+                <div class="evidence-card">
+                    <h3>💡 High-Intensity Tutoring</h3>
+                    <p>Providing well-qualified tutors who work with small groups of children several times weekly can help compensate for learning loss caused by COVID-19 school closures. Even two years after schools reopened, learning loss and emotional problems have continued (Siegler et al., 2024).</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Intervention Section -->
+        <div class="intervention-section">
+            <h2 class="section-header">Research in Action</h2>
+            
+            <div class="expert-box">
+                <div class="expert-name">JACLYN AURIEMMA</div>
+                <div class="expert-title">Supervisor of Curriculum and Instructional Support at Englewood Cliffs Public Schools</div>
+                <div class="expert-quote">
+                    "The lack of development of interpersonal skills and social-emotional competencies is really impacting students. 
+                    We see a lot less face-to-face interaction, so children have no practice in the core competencies that would help them for the rest of their lives."
+                </div>
+            </div>
+            
+            <h3 class="practices-title">Proven Strategies at Her School District</h3>
+            
+            <div class="practice-card">
+                <h4>🏫 SEL Programs Integrated into Curriculum</h4>
+                <p>Jaclyn uses research-based programs that emphasize how socioemotional competencies are just as important as any academic skill.</p>
+                <ul class="practice-bullets">
+                    <li><strong>Morning Advisory Time:</strong> 20 minutes of the homeroom's daily schedule is dedicated to teachers observing and connecting with students</li>
+                    <li><strong>Teacher Flexibility:</strong> Teachers are responsible for practicing both academic and socioemotional skills in the classroom</li>
+                    <li><strong>Real-life Application:</strong> Examples of these lessons include teaching eye contact, greetings, and social interactions</li>
+                    <li><strong>Grant-Funded Professional Development:</strong> All professional development is funded through grant money, with staff members sent out for training on SEL initiatives</li>
+                </ul>
+            </div>
+            
+            <div class="practice-card">
+                <h4>🧘 Mindfulness & Yoga Partnership</h4>
+                <p>Partnership with "Rise Yoga" to teach students about mindfulness and stress management</p>
+                <ul class="practice-bullets">
+                    <li>Paid practitioner comes in to teach teachers about mindfulness techniques</li>
+                    <li>Professional development for teachers to bring mindfulness practices into the classroom</li>
+                    <li>Partnership coordinated in conjunction with the PTA</li>
+                    <li>Focus on providing students with tools for managing stress and emotions</li>
+                </ul>
+            </div>
+
+            <div class="practice-card">
+                <h4>🌱 Growth Mindset Approach</h4>
+                <p>Teaching students that challenges are opportunities for growth, and not indicators of failure</p>
+                <ul class="practice-bullets">
+                    <li>Often tells students: "You can have a failure, but you are not a failure"</li>
+                    <li>Teaches them that skills can be built over time with consistent practice</li>
+                    <li>Reminds them that the students are in control of their learning and that it will be supported throughout their time at the school</li>
+                    <li>Emphasizes moving from a fixed mindset to a growth mindset</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Priorities Section -->
+        <div class="priorities-section">
+            <h2 class="section-header">Jaclyn's Three-Part Framework</h2>
+            
+            <div class="priority-grid">
+                <div class="priority-box">
+                    <div class="priority-number">1</div>
+                    <h3>Keep You Safe</h3>
+                    <p>Her main priority is to create an environment where students feel emotionally and physically safe to share and contribute daily in the classroom.</p>
+                </div>
+                
+                <div class="priority-box">
+                    <div class="priority-number">2</div>
+                    <h3>Teach You Things</h3>
+                    <p>Another significant part of her philosophy is to balance academic skills with social-emotional learning. It is important to acknowledge that both are essential for success.</p>
+                </div>
+                
+                <div class="priority-box">
+                    <div class="priority-number">3</div>
+                    <h3>Have Some Fun</h3>
+                    <p>If the first two steps of the framework are complete where safety and learning are established, then joy and engagement should naturally follow.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="call-to-action">
+            <h2 class="cta-title">Take Action Now!</h2>
+            
+            <div class="highlight-box">
+                <div class="highlight-quote">"If you are a great academic but don't feel supported, then nothing else matters."</div>
+                <div class="highlight-author">— JACLYN AURIEMMA</div>
+            </div>
+            
+            <div class="key-takeaway">
+                High-intensity tutoring, responsive classroom practices, and community partnerships can help compensate for learning loss. 
+                According to Jaclyn, teachers should acknowledge emotional competencies as skills that can be taught, just like reading or math.
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-content">
+                <div class="footer-title">INFOGRAPHIC AND INTERVIEW BY REIMI</div>
+                <div class="footer-info">Interview Date: November 26, 2025</div>
+                <div class="footer-info">Interviewee: Jaclyn Auriemma, Supervisor of Curriculum and Instruction Support at Englewood Cliffs Public Schools</div>
+                <div class="footer-credit">
+                    Theme 7: Research and Children's Welfare
+                </div>
+                <div class="footer-citation">
+                    Sources: Siegler, R. S., Saffran, J., Gershoff, E. T., & Leaper, C. (2024). How Children Develop. Worth Publishers, Macmillan Learning.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
